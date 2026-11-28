@@ -15,8 +15,6 @@ function whatsappLink(productName) {
 }
 
 function renderProduct(product, sectionTitle) { 
-  const image = product.image
-   const image = product.image
 const image = product.image
   ? `<img src="${product.image}" alt="${product.name}" loading="lazy">`
   : `<span>${window.STORE_SECTIONS[sectionTitle]?.icon || "✧"}</span>`;
