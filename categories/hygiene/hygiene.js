@@ -11,62 +11,62 @@ window.STORE_SECTIONS.hygiene = {
 	 name: "herbal essences",
       price: "119 درهم",
       description: "أضيفي وصف المنتج هنا.",
-      image: "categories/hygiene/a.png"
+      image: "categories/hygiene/a.PNG"
     },
 	 {
 	name: "gel douche dove",
       price: "59 درهم",
       description: "أضيفي وصف المنتج هنا.",
-      image:  "categories/hygiene/b.png"
+      image:  "categories/hygiene/b.PNG"
     },
 	 {
 	name: "dove original",
       price: "39 درهم",
       description: "أضيفي وصف المنتج هنا.",
-      image:  "categories/hygiene/c.png"
+      image:  "categories/hygiene/c.PNG"
     },
 	 {
 	name: "deodorant dove",
       price: "39 درهم",
       description: "أضيفي وصف المنتج هنا.",
-      image:  "categories/hygiene/d.png"
+      image:  "categories/hygiene/d.PNG"
     },
 	 {
 	
 	name: "lait ACM depiwhite",
       price: "199 درهم",
       description: "أضيفي وصف المنتج هنا.",
-      image:  "categories/hygiene/e.png"
+      image:  "categories/hygiene/e.PNG"
     },
 	{
 	name: "essence call me queen",
       price: "79 درهم",
       description: "أضيفي وصف المنتج هنا.",
-      image:  "categories/hygiene/f.png"
+      image:  "categories/hygiene/f.PNG"
     },
 	{
 	name: "essence lash princess",
       price: "69 درهم",
       description: "أضيفي وصف المنتج هنا.",
-      image:  "categories/hygiene/g.png"
+      image:  "categories/hygiene/g.PNG"
     },
 	{
 	name: "essence call me queen",
       price: "79 درهم",
       description: "أضيفي وصف المنتج هنا.",
-      image:  "categories/hygiene/h.jpg"
+      image:  "categories/hygiene/h.JPG"
     },
 	{
 	name: "essence lash princiss",
       price: "69 درهم",
       description: "أضيفي وصف المنتج هنا.",
-      image:  "categories/hygiene/i.jpg"
+      image:  "categories/hygiene/i.JPG"
     },
 	{
 	name: "essence lash princiss",
       price: "69 درهم",
       description: "أضيفي وصف المنتج هنا.",
-      image:  "categories/hygiene/j.jpg"
+      image:  "categories/hygiene/j.JPG"
     }
   ]
 };

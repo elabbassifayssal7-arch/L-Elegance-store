@@ -10,31 +10,31 @@ window.STORE_SECTIONS.makeup = {
       name: ",la roche-posay واقي الشمس",
       price: "179 درهم",
       description: "أضيفي وصف المنتج هنا.",
-      image: "categories/makeup/a.png"
+      image: "categories/makeup/a.PNG"
     },
 	{
       name: "vichy الشمس فيشي",
       price: "175 درهم",
       description: "أضيفي وصف المنتج هنا.",
-      image: "categories/makeup/b.png"
+      image: "categories/makeup/b.PNG"
     },
 	{
       name: "eucerin oil control واقي الشمس ",
       price: "199 درهم",
       description: "أضيفي وصف المنتج هنا.",
-      image: "categories/makeup/c.jpg" 
+      image: "categories/makeup/c.JPG" 
 	  },
 	{
       name: "eucerin pigment controlواقي الشمس",
       price: "169 درهم",
       description: "أضيفي وصف المنتج هنا.",
-      image: "categories/makeup/d.png"   
+      image: "categories/makeup/d.PNG"   
 	  },
 	{
       name: "la roche-posay واقي الشمس",
       price: "179 درهم",
       description: "أضيفي وصف المنتج هنا.",
-      image: "categories/makeup/e.png"
+      image: "categories/makeup/e.PNG"
     }
   ]
 };
