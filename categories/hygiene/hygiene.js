@@ -11,7 +11,7 @@ window.STORE_SECTIONS.hygiene = {
 	 name: "herbal essences",
       price: "119 درهم",
       description: "أضيفي وصف المنتج هنا.",
-      image: "categories/hygiene/a.PNG"
+      image: "categories/hygiene/a.jpg"
     },
 	 {
 	name: "gel douche dove",
