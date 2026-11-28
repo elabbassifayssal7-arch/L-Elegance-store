@@ -14,7 +14,7 @@ function whatsappLink(productName) {
   return `https://wa.me/${STORE_CONFIG.whatsapp}?text=${encodeURIComponent(message)}`;
 }
 
-function renderProduct(product, sectionTitle) {
+function renderProduct(product, sectionTitle) { 
   const image = product.image
    const image = product.image
 const image = product.image
